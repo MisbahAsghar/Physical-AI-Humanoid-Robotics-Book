@@ -7,7 +7,7 @@ surface: agent
 model: claude-sonnet-4-5-20250929
 feature: 001-content-architect-subagent
 branch: 001-content-architect-subagent
-user: NaimalArain13
+user: https://github.com/MisbahAsghar/Physical-AI-Humanoid-Robotics-Book.git
 command: /sp.specify
 labels: ["specification", "subagent", "content-architect", "docusaurus", "textbook", "scaffolding"]
 links:

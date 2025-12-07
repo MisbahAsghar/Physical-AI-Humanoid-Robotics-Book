@@ -7,7 +7,7 @@ surface: agent
 model: claude-sonnet-4.5
 feature: 004-rag-chatbot
 branch: book-writing
-user: naimalarain
+user: misbahasghar
 command: /sp.tasks
 labels: ["tasks", "rag-chatbot", "task-breakdown", "gemini", "fastembed", "deployment"]
 links:

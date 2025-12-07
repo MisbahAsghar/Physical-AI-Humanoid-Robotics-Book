@@ -7,7 +7,7 @@ surface: agent
 model: claude-opus-4.5
 feature: 004-rag-chatbot
 branch: book-writing
-user: naimalarain
+user: misbahasghar
 command: manual
 labels: ["specification", "rag-chatbot", "hackathon", "cursor-agent", "zero-cost"]
 links:

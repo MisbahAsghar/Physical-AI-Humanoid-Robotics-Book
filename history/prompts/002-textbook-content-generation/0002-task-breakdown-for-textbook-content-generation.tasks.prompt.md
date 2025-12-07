@@ -7,7 +7,7 @@ surface: agent
 model: claude-sonnet-4-5-20250929
 feature: 002-textbook-content-generation
 branch: book-writing
-user: naimalarain
+user: misbahasghar
 command: /sp.tasks
 labels: ["tasks", "textbook-generation", "task-breakdown", "user-story-organization"]
 links:

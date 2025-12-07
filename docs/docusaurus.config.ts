@@ -18,17 +18,17 @@ const config: Config = {
   // --- GITHUB DEPLOYMENT / HOSTING CHANGES ---
   // Set the production url of your site here
   // *** CHANGE 1: Update the URL to your GitHub Pages URL ***
-  url: 'https://narmeenasghar.github.io/', 
+  url: 'https://misbahasghar.github.io/', 
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   // *** CHANGE 2: Update the base URL to your repository name (with leading/trailing slashes) ***
-  baseUrl: '/Physical-AI-Humanoid-Robotics-TextBook/', 
+  baseUrl: '/Physical-AI-Humanoid-Robotics-Book/', 
 
   // GitHub pages deployment config.
   // *** CHANGE 3: Update organizationName to your GitHub Username ***
-  organizationName: 'NarmeenAsghar', 
+  organizationName: 'MisbahAsghar', 
   // *** CHANGE 4: Update projectName to your Repository Name ***
-  projectName: 'Physical-AI-Humanoid-Robotics-TextBook', 
+  projectName: 'Physical-AI-Humanoid-Robotics-Book', 
 
   // Deployment branch configuration
   deploymentBranch: 'gh-pages',
@@ -59,7 +59,7 @@ const config: Config = {
           // Edit this page links
           // *** CHANGE 5: Update the editUrl to your new repo path ***
           editUrl:
-            'https://github.com/NarmeenAsghar/Physical-AI-Humanoid-Robotics-TextBook/tree/master/docs/',
+            'https://github.com/MisbahAsghar/Physical-AI-Humanoid-Robotics-Book/tree/master/docs/',
         },
         blog: {
           showReadingTime: true,
@@ -70,7 +70,7 @@ const config: Config = {
           // Edit this page links
           // *** CHANGE 6: Update the editUrl for the blog to your new repo path ***
           editUrl:
-            'https://github.com/NarmeenAsghar/Physical-AI-Humanoid-Robotics-TextBook/tree/master/docs/',
+            'https://github.com/MisbahAsghar/Physical-AI-Humanoid-Robotics-Book/tree/master/docs/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -150,7 +150,7 @@ const config: Config = {
             {
               label: 'GitHub',
               // *** CHANGE 7: Update the GitHub link in the footer ***
-              href: 'https://github.com/NarmeenAsghar/Physical-AI-Humanoid-Robotics-TextBook',
+              href: 'https://github.com/MisbahAsghar/Physical-AI-Humanoid-Robotics-Book',
             },
           ],
         },
